@@ -6,5 +6,7 @@ References:
 
 
 Continuous and discrete distributions (time series).
+
 fitting:Viterbi-like algorithm and maximization of KL divergence.
+
 Implementation in C++20.
