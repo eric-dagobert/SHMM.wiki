@@ -1,5 +1,6 @@
 References:
 [Explicit Duration Switching HMM](http://silviac.yolasite.com/resources/UHMSMebook.pdf)
+
 [SHMM](https://www.cs.ubc.ca/~murphyk/Papers/segment.pdf)
 
 
